@@ -1,12 +1,13 @@
 {
-  "refreshed_at_utc": "2026-12-10T00:41:31.896233+00:00",
-  "source": "socrata_api",
-  "fallback_used": false,
+  "refreshed_at_utc": "2026-12-11T03:00:58.164420+00:00",
+  "source": "existing_cache_fallback",
+  "fallback_used": true,
   "raw_rows": 294991,
   "clean_rows": 294991,
   "inspection_rows": 88077,
   "latest_restaurants": 31519,
   "halal_supported": false,
   "halal_note": "The source inspection dataset does not include a reliable halal field, so NYFS does not currently offer halal filtering.",
-  "last_record_date": "2026-12-09T06:00:22"
+  "last_record_date": "2026-12-09T06:00:22",
+  "refresh_error": "503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/43nn-pn8j.json?%24limit=20000&%24offset=0"
 }
