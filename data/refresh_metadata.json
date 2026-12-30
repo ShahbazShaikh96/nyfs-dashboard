@@ -1,12 +1,12 @@
 {
-  "refreshed_at_utc": "2026-12-29T17:48:26.366638+00:00",
+  "refreshed_at_utc": "2026-12-30T17:32:38.928405+00:00",
   "source": "socrata_api",
   "fallback_used": false,
-  "raw_rows": 296271,
-  "clean_rows": 296271,
-  "inspection_rows": 86907,
-  "latest_restaurants": 31020,
+  "raw_rows": 296308,
+  "clean_rows": 296308,
+  "inspection_rows": 88577,
+  "latest_restaurants": 31565,
   "halal_supported": false,
   "halal_note": "The source inspection dataset does not include a reliable halal field, so NYFS does not currently offer halal filtering.",
-  "last_record_date": "2026-12-28T06:00:23"
+  "last_record_date": "2026-12-29T06:00:40"
 }
